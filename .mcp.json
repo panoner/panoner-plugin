@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "panoner": {
+      "type": "http",
+      "url": "https://panoner.com/api/mcp"
+    }
+  }
+}

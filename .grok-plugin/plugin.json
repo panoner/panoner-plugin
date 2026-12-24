@@ -1,0 +1,15 @@
+{
+  "name": "panoner",
+  "displayName": "Panoner",
+  "version": "1.0.0",
+  "description": "Manage your Panoner website, business details and customers by chatting.",
+  "author": {
+    "name": "MGZR LLC",
+    "email": "support@panoner.com"
+  },
+  "homepage": "https://panoner.com",
+  "repository": "https://github.com/panoner/panoner-plugin",
+  "license": "MIT",
+  "keywords": ["panoner", "website", "small business", "blog", "customers", "working hours"],
+  "mcpServers": "./.mcp.json"
+}

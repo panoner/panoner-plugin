@@ -11,6 +11,6 @@
   "repository": "https://github.com/panoner/panoner-plugin",
   "license": "MIT",
   "keywords": ["panoner", "website", "small business", "blog", "customers", "working hours"],
-  "logo": "assets/logo.png",
+  "logo": "assets/logo-plate.png",
   "mcpServers": "./mcp.json"
 }

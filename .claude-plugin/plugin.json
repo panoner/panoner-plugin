@@ -11,7 +11,7 @@
   "repository": "https://github.com/panoner/panoner-plugin",
   "license": "MIT",
   "keywords": ["panoner", "website", "small business", "blog", "customers", "working hours"],
-  "icon": "./assets/mark.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://help.panoner.com/manual/business/claude",
   "supportUrl": "https://panoner.com/contact",
   "privacyPolicyUrl": "https://panoner.com/legal/privacy",

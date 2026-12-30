@@ -1,4 +1,4 @@
-<img src="assets/logo.png" alt="Panoner" width="96">
+![Panoner](assets/logo-128.png)
 
 # Panoner plugin
 
